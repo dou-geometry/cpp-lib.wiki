@@ -1,4 +1,4 @@
-```
+```cpp
 // structure
 // structure/chain.hpp
 template<typename C>
